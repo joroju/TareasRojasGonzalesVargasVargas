@@ -44,10 +44,6 @@ tiempo total de ejecución.
 | Editor utilizado | Nano |
 | Control de versiones | GitHub |
 
-Se utilizó Raspberry Pi Imager para instalar Raspberry Pi OS,
-según la autorización brindada por el profesor, debido a la
-descontinuación de NOOBS y su falta de soporte oficial para
-Raspberry Pi 5.
 
 ## 3. Componentes electrónicos
 
@@ -58,7 +54,7 @@ Raspberry Pi 5.
 - LED.
 - Resistencia de 330 Ω.
 - Protoboard.
-- Cables Dupont.
+- Cables jumper.
 
 ## 4. Conexiones GPIO
 
